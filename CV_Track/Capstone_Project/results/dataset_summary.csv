@@ -1,0 +1,7 @@
+category,Train,Validation,Test,Total
+Tomato___Bacterial_spot,28,6,6,40
+Tomato___Early_blight,28,6,6,40
+Tomato___Late_blight,28,6,6,40
+Tomato___Septoria_leaf_spot,28,6,6,40
+Tomato___healthy,28,6,6,40
+Total,140,30,30,200
