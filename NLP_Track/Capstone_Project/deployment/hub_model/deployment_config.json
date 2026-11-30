@@ -1,0 +1,30 @@
+{
+    "project": "The Scientific Signal Desk",
+    "model_type": "TF-IDF + Logistic Regression",
+    "confidence_threshold": 0.35,
+    "categories": {
+        "cs.AI": "Artificial Intelligence",
+        "cs.CL": "Natural Language Processing",
+        "cs.CR": "Cryptography and Security",
+        "cs.CV": "Computer Vision",
+        "cs.LG": "Machine Learning"
+    },
+    "label2id": {
+        "cs.AI": 0,
+        "cs.CL": 1,
+        "cs.CR": 2,
+        "cs.CV": 3,
+        "cs.LG": 4
+    },
+    "id2label": {
+        "0": "cs.AI",
+        "1": "cs.CL",
+        "2": "cs.CR",
+        "3": "cs.CV",
+        "4": "cs.LG"
+    },
+    "transformer_max_length": 256,
+    "validation_macro_f1": 0.8141853969034496,
+    "original_macro_f1": 0.816836043072995,
+    "shifted_macro_f1": 0.7581902306677344
+}

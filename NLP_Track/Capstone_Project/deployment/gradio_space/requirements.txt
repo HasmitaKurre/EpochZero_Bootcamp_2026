@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+transformers==4.57.1
+gradio==6.32.0
+huggingface_hub
+numpy
+scipy
+pandas
+scikit-learn==1.9.1
+joblib==1.6.0
+nltk==3.10.4
+safetensors
