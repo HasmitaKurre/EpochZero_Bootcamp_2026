@@ -1,0 +1,4 @@
+filename,image_path,mask_path,category,severity
+Tomato___Bacterial_spot_004.jpg,/content/drive/MyDrive/LeafQuant/raw_data/images/Tomato___Bacterial_spot_004.jpg,/content/drive/MyDrive/LeafQuant/raw_data/masks/Tomato___Bacterial_spot_004.png,Tomato___Bacterial_spot,1.003396109910466
+Tomato___Bacterial_spot_002.jpg,/content/drive/MyDrive/LeafQuant/raw_data/images/Tomato___Bacterial_spot_002.jpg,/content/drive/MyDrive/LeafQuant/raw_data/masks/Tomato___Bacterial_spot_002.png,Tomato___Bacterial_spot,17.3311565561093
+Tomato___Bacterial_spot_001.jpg,/content/drive/MyDrive/LeafQuant/raw_data/images/Tomato___Bacterial_spot_001.jpg,/content/drive/MyDrive/LeafQuant/raw_data/masks/Tomato___Bacterial_spot_001.png,Tomato___Bacterial_spot,21.543134422343226

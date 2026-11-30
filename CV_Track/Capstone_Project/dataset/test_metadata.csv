@@ -1,0 +1,2 @@
+filename,image_path,mask_path,category,severity
+Tomato___Bacterial_spot_003.jpg,/content/drive/MyDrive/LeafQuant/raw_data/images/Tomato___Bacterial_spot_003.jpg,/content/drive/MyDrive/LeafQuant/raw_data/masks/Tomato___Bacterial_spot_003.png,Tomato___Bacterial_spot,0.0
