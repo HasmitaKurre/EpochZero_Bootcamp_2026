@@ -1,0 +1,9 @@
+{
+    "project": "The Scientific Signal Desk",
+    "best_model": "TF-IDF + Logistic Regression",
+    "huggingface_model": "https://huggingface.co/Hasmitak/scientific-signal-desk-model",
+    "huggingface_space": "https://huggingface.co/spaces/Hasmitak/scientific-signal-desk",
+    "confidence_threshold": 0.35,
+    "original_macro_f1": 0.816836043072995,
+    "shifted_macro_f1": 0.7581902306677344
+}

@@ -1,0 +1,24 @@
+{
+    "project": "Scientific Signal Desk",
+    "random_seed": 42,
+    "number_of_classes": 5,
+    "categories": {
+        "cs.AI": "Artificial Intelligence",
+        "cs.CL": "Natural Language Processing",
+        "cs.CR": "Cryptography and Security",
+        "cs.CV": "Computer Vision",
+        "cs.LG": "Machine Learning"
+    },
+    "training_samples": 1725,
+    "validation_samples": 370,
+    "original_test_samples": 370,
+    "shifted_test_samples": 446,
+    "best_model": "TF-IDF + Logistic Regression",
+    "best_validation_macro_f1": 0.8141853969034496,
+    "best_original_macro_f1": 0.816836043072995,
+    "best_shifted_macro_f1": 0.7581902306677344,
+    "largest_f1_drop_model": "Bi-LSTM",
+    "largest_f1_drop": 0.06821097787727692,
+    "smallest_f1_drop_model": "DistilBERT",
+    "smallest_f1_drop": 0.05183485825664491
+}

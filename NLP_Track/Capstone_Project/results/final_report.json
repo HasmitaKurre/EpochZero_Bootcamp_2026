@@ -1,0 +1,108 @@
+{
+    "project": "The Scientific Signal Desk",
+    "best_model": "TF-IDF + Logistic Regression",
+    "model_comparison": [
+        {
+            "Model": "TF-IDF + Logistic Regression",
+            "Validation Macro-F1": 0.8141853969034496,
+            "Original Accuracy": 0.8189189189189189,
+            "Original Macro-F1": 0.816836043072995,
+            "Shifted Accuracy": 0.7802690582959642,
+            "Shifted Macro-F1": 0.7581902306677344,
+            "F1 Drop": 0.05864581240526057,
+            "Training Time (s)": 4.312135365999893
+        },
+        {
+            "Model": "Bi-LSTM",
+            "Validation Macro-F1": 0.6648215518810182,
+            "Original Accuracy": 0.6513513513513514,
+            "Original Macro-F1": 0.6378960677044582,
+            "Shifted Accuracy": 0.6098654708520179,
+            "Shifted Macro-F1": 0.5696850898271812,
+            "F1 Drop": 0.06821097787727692,
+            "Training Time (s)": 247.78076209400024
+        },
+        {
+            "Model": "DistilBERT",
+            "Validation Macro-F1": 0.7975448411237885,
+            "Original Accuracy": 0.8108108108108109,
+            "Original Macro-F1": 0.8061173268334393,
+            "Shifted Accuracy": 0.7757847533632287,
+            "Shifted Macro-F1": 0.7542824685767944,
+            "F1 Drop": 0.05183485825664491,
+            "Training Time (s)": 1801.7921718059997
+        }
+    ],
+    "calibration": [
+        {
+            "Dataset": "Validation",
+            "ECE": 0.32901168309249845
+        },
+        {
+            "Dataset": "Original Test",
+            "ECE": 0.33039663641526207
+        },
+        {
+            "Dataset": "Shifted Test",
+            "ECE": 0.31806581705499026
+        }
+    ],
+    "abstention": [
+        {
+            "Threshold": 0.0,
+            "Total Samples": 370,
+            "Accepted Samples": 370,
+            "Rejected Samples": 0,
+            "Coverage": 1.0,
+            "Abstention Rate": 0.0,
+            "Accepted Accuracy": 0.8189189189189189,
+            "Accepted Macro Precision": 0.8197895586423686,
+            "Accepted Macro F1": 0.816836043072995,
+            "Dataset": "Original Test",
+            "Method": "Without Abstention"
+        },
+        {
+            "Threshold": 0.35,
+            "Total Samples": 370,
+            "Accepted Samples": 296,
+            "Rejected Samples": 74,
+            "Coverage": 0.8,
+            "Abstention Rate": 0.2,
+            "Accepted Accuracy": 0.8682432432432432,
+            "Accepted Macro Precision": 0.8625582373223446,
+            "Accepted Macro F1": 0.8576516639102353,
+            "Dataset": "Original Test",
+            "Method": "With Abstention"
+        },
+        {
+            "Threshold": 0.0,
+            "Total Samples": 446,
+            "Accepted Samples": 446,
+            "Rejected Samples": 0,
+            "Coverage": 1.0,
+            "Abstention Rate": 0.0,
+            "Accepted Accuracy": 0.7802690582959642,
+            "Accepted Macro Precision": 0.7648635473303428,
+            "Accepted Macro F1": 0.7581902306677344,
+            "Dataset": "Shifted Test",
+            "Method": "Without Abstention"
+        },
+        {
+            "Threshold": 0.35,
+            "Total Samples": 446,
+            "Accepted Samples": 338,
+            "Rejected Samples": 108,
+            "Coverage": 0.757847533632287,
+            "Abstention Rate": 0.242152466367713,
+            "Accepted Accuracy": 0.8520710059171598,
+            "Accepted Macro Precision": 0.8424829719212396,
+            "Accepted Macro F1": 0.8311257135375753,
+            "Dataset": "Shifted Test",
+            "Method": "With Abstention"
+        }
+    ],
+    "confidence_threshold": 0.35,
+    "original_errors": 67,
+    "shifted_errors": 98,
+    "shifted_precision_improvement": 0.07761942459089677
+}

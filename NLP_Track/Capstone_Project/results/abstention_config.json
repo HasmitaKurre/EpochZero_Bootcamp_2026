@@ -1,0 +1,12 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "confidence_threshold": 0.35,
+    "minimum_validation_coverage": 0.7,
+    "threshold_selection": "Validation Macro Precision",
+    "original_ece": 0.33039663641526207,
+    "shifted_ece": 0.31806581705499026,
+    "shifted_precision_before": 0.7648635473303428,
+    "shifted_precision_after": 0.8424829719212396,
+    "shifted_coverage": 0.757847533632287,
+    "shifted_abstention_rate": 0.242152466367713
+}
