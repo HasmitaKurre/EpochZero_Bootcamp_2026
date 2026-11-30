@@ -1,0 +1,34 @@
+{
+  "vocab_size": 8026,
+  "embedding_dim": 128,
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "num_classes": 5,
+  "dropout": 0.3,
+  "max_len": 256,
+  "pad_idx": 0,
+  "unk_idx": 1,
+  "label2id": {
+    "cs.AI": 0,
+    "cs.CL": 1,
+    "cs.CR": 2,
+    "cs.CV": 3,
+    "cs.LG": 4
+  },
+  "id2label": {
+    "0": "cs.AI",
+    "1": "cs.CL",
+    "2": "cs.CR",
+    "3": "cs.CV",
+    "4": "cs.LG"
+  },
+  "categories": {
+    "cs.AI": "Artificial Intelligence",
+    "cs.CL": "Natural Language Processing",
+    "cs.CR": "Cryptography and Security",
+    "cs.CV": "Computer Vision",
+    "cs.LG": "Machine Learning"
+  },
+  "best_epoch": 6,
+  "best_validation_f1": 0.6648215518810182
+}
