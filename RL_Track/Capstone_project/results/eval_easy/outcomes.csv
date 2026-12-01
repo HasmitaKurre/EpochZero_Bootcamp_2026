@@ -1,0 +1,5 @@
+agent,battery,crater,success,timeout
+heuristic,0,0,300,0
+random,54,235,7,4
+shaped,254,21,5,20
+sparse,260,5,0,35
