@@ -1,0 +1,6 @@
+gymnasium>=1.0,<2
+numpy
+pygame>=2.5
+pandas
+matplotlib
+torch>=2.5
